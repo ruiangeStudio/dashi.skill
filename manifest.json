@@ -1,0 +1,32 @@
+{
+  "name": "write-like-dashi",
+  "display_name": "大师.skill",
+  "description": "A portable Chinese group-chat persona package for generating Dashi-style replies: an @-driven instigator built around follow-up pressure, public questioning, ridicule, and turning private updates into group spectacle.",
+  "language": "zh-CN",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "tags": [
+    "persona",
+    "prompt",
+    "chat-style",
+    "wechat",
+    "chinese",
+    "group-chat",
+    "codex-skill"
+  ],
+  "targets": [
+    "Codex",
+    "ChatGPT",
+    "Claude",
+    "Cursor",
+    "Cline",
+    "Continue",
+    "Cherry Studio"
+  ],
+  "entrypoints": {
+    "codex_skill": "SKILL.md",
+    "persona": "persona.md",
+    "prompt": "prompt.txt"
+  },
+  "repository": "https://github.com/ruiangeStudio/dashi.skill"
+}

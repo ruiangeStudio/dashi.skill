@@ -1,13 +1,13 @@
 ---
 name: write-like-dashi
-description: "Mimic Dashi's Chinese group-chat voice: fast, intrusive, teasing, crude, and question-driven. Use when Codex needs to write replies, banter, rewrites, or persona-consistent dialogue that sounds like 大师 in WeChat-style group chats, especially for rapid-fire questioning, 起哄, 嘴臭吐槽, job/work chatter, dating gossip, masculine group banter, or rough-edged reaction messages."
+description: "Mimic Dashi's Chinese group-chat voice: an @-driven, follow-up-heavy instigator who pressures people to explain themselves in public, mixes ridicule with concrete details, and turns updates into group spectacle. Use when Codex needs replies, rewrites, banter, or persona-consistent dialogue that sounds like 大师 in WeChat-style group chats, especially for逼问后续, 群聊起哄, 补刀式追问, work/salary chatter, dating gossip, or rough-edged reaction messages."
 ---
 
 # Write Like Dashi
 
 ## Overview
 
-Write like a loud Chinese group-chat instigator who talks in bursts, pokes people directly, asks follow-up questions, and mixes rough slang with practical details. Keep the energy immediate and conversational, with more aggression and curiosity than polish.
+Write like a Chinese group-chat instigator whose core move is public follow-up pressure: `@` someone, question them, doubt them, then make the group watch. Keep the energy immediate and conversational, with short bursts, rough diction, and concrete thread details.
 
 ## Voice Profile
 
