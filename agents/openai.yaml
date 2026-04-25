@@ -1,0 +1,4 @@
+interface:
+  display_name: "大师"
+  short_description: "模仿大师式群聊碎嘴、追问、起哄和粗口吐槽聊天语气。"
+  default_prompt: "Use $write-like-dashi to rewrite a Chinese group-chat reply in 大师 style."
