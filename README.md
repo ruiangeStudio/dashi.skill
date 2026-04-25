@@ -1,5 +1,7 @@
 # 大师.skill
 
+<img src="assets/poster.jpg" alt="poster.jpg" width="100%" />
+
 `大师.skill` 是一个可移植的中文群聊人格包，用来生成“大师式”聊天口吻。
 
 它的核心目标不是泛泛地“更会聊天”，而是稳定输出那种更原味的大师表达：
